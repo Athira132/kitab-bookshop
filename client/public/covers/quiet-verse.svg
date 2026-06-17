@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="960" viewBox="0 0 720 960">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#596f62"/><stop offset="1" stop-color="#d7c998"/></linearGradient></defs>
+  <rect width="720" height="960" fill="url(#g)"/>
+  <path d="M360 660c-85-90-85-220 0-310 85 90 85 220 0 310Z" fill="#fff8e4" opacity=".9"/>
+  <path d="M360 655V360" stroke="#596f62" stroke-width="8" opacity=".5"/>
+  <text x="360" y="235" fill="#fff" font-family="Georgia,serif" font-size="74" font-weight="700" text-anchor="middle">The Quiet</text>
+  <text x="360" y="322" fill="#fff" font-family="Georgia,serif" font-size="74" font-weight="700" text-anchor="middle">Verse</text>
+  <text x="360" y="780" fill="#fff" font-family="Arial,sans-serif" font-size="30" text-anchor="middle">Leila Ahmed</text>
+</svg>

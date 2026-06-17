@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="960" viewBox="0 0 720 960">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#263d35"/><stop offset="1" stop-color="#b8995b"/></linearGradient></defs>
+  <rect width="720" height="960" fill="url(#g)"/>
+  <rect x="74" y="80" width="572" height="800" rx="18" fill="none" stroke="#f7f0dd" stroke-width="8"/>
+  <path d="M180 640h360M220 590h280M250 540h220" stroke="#f7f0dd" stroke-width="10" stroke-linecap="round"/>
+  <text x="360" y="235" fill="#fff7e6" font-family="Georgia,serif" font-size="66" font-weight="700" text-anchor="middle">The Silent</text>
+  <text x="360" y="315" fill="#fff7e6" font-family="Georgia,serif" font-size="66" font-weight="700" text-anchor="middle">Library</text>
+  <text x="360" y="760" fill="#fff7e6" font-family="Arial,sans-serif" font-size="30" text-anchor="middle">Anika Rao</text>
+</svg>

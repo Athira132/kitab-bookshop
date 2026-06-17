@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="960" viewBox="0 0 720 960">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#263f5f"/><stop offset="1" stop-color="#c0a15f"/></linearGradient></defs>
+  <rect width="720" height="960" fill="url(#g)"/>
+  <path d="M145 555c70-45 130-45 200 0s130 45 200 0" fill="none" stroke="#f8f0dd" stroke-width="13" stroke-linecap="round"/>
+  <path d="M175 620c70-45 130-45 200 0s130 45 200 0" fill="none" stroke="#f8f0dd" stroke-width="13" stroke-linecap="round" opacity=".8"/>
+  <text x="360" y="235" fill="#fff" font-family="Georgia,serif" font-size="70" font-weight="700" text-anchor="middle">Tides of</text>
+  <text x="360" y="320" fill="#fff" font-family="Georgia,serif" font-size="70" font-weight="700" text-anchor="middle">Time</text>
+  <text x="360" y="775" fill="#fff" font-family="Arial,sans-serif" font-size="30" text-anchor="middle">Isabella Cruz</text>
+</svg>

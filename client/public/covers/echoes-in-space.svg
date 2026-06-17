@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="960" viewBox="0 0 720 960">
+  <defs><radialGradient id="g" cx=".45" cy=".35" r=".8"><stop stop-color="#355c7d"/><stop offset=".55" stop-color="#18233a"/><stop offset="1" stop-color="#070b18"/></radialGradient></defs>
+  <rect width="720" height="960" fill="url(#g)"/>
+  <circle cx="470" cy="465" r="92" fill="#f0d082"/>
+  <circle cx="430" cy="430" r="92" fill="#18233a" opacity=".86"/>
+  <path d="M170 635c120-70 260-70 380 0" fill="none" stroke="#f6f2df" stroke-width="10" stroke-linecap="round"/>
+  <text x="360" y="225" fill="#fff" font-family="Georgia,serif" font-size="68" font-weight="700" text-anchor="middle">Echoes in</text>
+  <text x="360" y="305" fill="#fff" font-family="Georgia,serif" font-size="68" font-weight="700" text-anchor="middle">Space</text>
+  <text x="360" y="780" fill="#fff" font-family="Arial,sans-serif" font-size="30" text-anchor="middle">Noah Murphy</text>
+</svg>

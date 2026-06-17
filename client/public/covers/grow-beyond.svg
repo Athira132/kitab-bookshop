@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="960" viewBox="0 0 720 960">
+  <defs><linearGradient id="g" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#285144"/><stop offset="1" stop-color="#bfd170"/></linearGradient></defs>
+  <rect width="720" height="960" fill="url(#g)"/>
+  <path d="M360 670V420M360 520c-88-85-160-75-210 30 105 16 170-5 210-30ZM360 470c80-88 156-82 210 18-94 22-164 9-210-18Z" fill="#fff8de" opacity=".9"/>
+  <text x="360" y="235" fill="#fff8de" font-family="Georgia,serif" font-size="72" font-weight="700" text-anchor="middle">Grow</text>
+  <text x="360" y="320" fill="#fff8de" font-family="Georgia,serif" font-size="72" font-weight="700" text-anchor="middle">Beyond</text>
+  <text x="360" y="780" fill="#fff8de" font-family="Arial,sans-serif" font-size="30" text-anchor="middle">Arjun Shah</text>
+</svg>

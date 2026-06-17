@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="960" viewBox="0 0 720 960">
+  <defs><linearGradient id="g" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#325064"/><stop offset="1" stop-color="#d0c27e"/></linearGradient></defs>
+  <rect width="720" height="960" fill="url(#g)"/>
+  <path d="M160 600c80-110 160-110 240 0s160 110 240 0" fill="none" stroke="#fff7e6" stroke-width="12" stroke-linecap="round"/>
+  <path d="M205 505h310M245 555h230" stroke="#fff7e6" stroke-width="8" stroke-linecap="round"/>
+  <text x="360" y="220" fill="#fff7e6" font-family="Georgia,serif" font-size="60" font-weight="700" text-anchor="middle">Wanderer</text>
+  <text x="360" y="295" fill="#fff7e6" font-family="Georgia,serif" font-size="60" font-weight="700" text-anchor="middle">of Words</text>
+  <text x="360" y="770" fill="#fff7e6" font-family="Arial,sans-serif" font-size="30" text-anchor="middle">Liam Brooks</text>
+</svg>

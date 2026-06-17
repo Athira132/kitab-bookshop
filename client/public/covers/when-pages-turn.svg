@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="960" viewBox="0 0 720 960">
+  <defs><linearGradient id="g" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#5c3f55"/><stop offset="1" stop-color="#d6a15f"/></linearGradient></defs>
+  <rect width="720" height="960" fill="url(#g)"/>
+  <circle cx="360" cy="470" r="160" fill="none" stroke="#fff4df" stroke-width="8"/>
+  <path d="M270 480c56-55 124-55 180 0v150c-56-42-124-42-180 0z" fill="#fff4df" opacity=".92"/>
+  <text x="360" y="220" fill="#fff7e6" font-family="Georgia,serif" font-size="62" font-weight="700" text-anchor="middle">When Pages</text>
+  <text x="360" y="295" fill="#fff7e6" font-family="Georgia,serif" font-size="62" font-weight="700" text-anchor="middle">Turn</text>
+  <text x="360" y="775" fill="#fff7e6" font-family="Arial,sans-serif" font-size="30" text-anchor="middle">Noah Patel</text>
+</svg>

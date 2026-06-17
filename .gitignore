@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment variables (contains secrets - never commit)
+.env
+server/.env
+
+# Build output
+client/dist/
+client/build/
+
+# MongoDB local data files (never commit a database)
+mongo-data/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="960" viewBox="0 0 720 960">
+  <defs><linearGradient id="g" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#293241"/><stop offset="1" stop-color="#78a6a3"/></linearGradient></defs>
+  <rect width="720" height="960" fill="url(#g)"/>
+  <path d="M160 660V420h90v240M295 660V350h110v310M450 660V455h110v205" fill="none" stroke="#f4f1df" stroke-width="12"/>
+  <path d="M180 465h40M180 525h40M320 400h55M320 470h55M475 505h45M475 565h45" stroke="#f4f1df" stroke-width="8"/>
+  <text x="360" y="220" fill="#fff" font-family="Georgia,serif" font-size="58" font-weight="700" text-anchor="middle">City of Short</text>
+  <text x="360" y="292" fill="#fff" font-family="Georgia,serif" font-size="58" font-weight="700" text-anchor="middle">Stories</text>
+  <text x="360" y="780" fill="#fff" font-family="Arial,sans-serif" font-size="30" text-anchor="middle">Maya Smith</text>
+</svg>
